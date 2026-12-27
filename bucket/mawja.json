@@ -1,0 +1,24 @@
+{
+    "version": "7.0.2",
+    "description": "Band and cell lock, live RF telemetry, tower scan and ping monitor for 4G/5G home routers (Huawei, Brovi, ZTE, TP-Link)",
+    "homepage": "https://ds1s1s1.github.io/Mawja/",
+    "license": "MIT",
+    "url": "https://github.com/ds1s1s1/Mawja/releases/download/v7.0.2/Mawja.exe",
+    "hash": "646400383a77e3d952f08256747812eb77afbff4b92b5c896dd0986c2ee7437c",
+    "bin": "Mawja.exe",
+    "shortcuts": [
+        [
+            "Mawja.exe",
+            "Mawja"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/ds1s1s1/Mawja"
+    },
+    "autoupdate": {
+        "url": "https://github.com/ds1s1s1/Mawja/releases/download/v$version/Mawja.exe",
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
